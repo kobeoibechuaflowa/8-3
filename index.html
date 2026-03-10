@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8/3 - Vui vẻ nghen </title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Floating Hearts Container -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl">
+        <i class="fas fa-music"></i>
+        <span>Nhạc nền</span>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- TRANG 1: Nhập tên -->
+        <div class="page page-1 active" id="page1">
+            <div class="card glass-effect">
+                <h1 class="title">🌸 8/3 Yêu Thương 🌸</h1>
+                <p class="subtitle">Nhập tên để nhận lời chúc đặc biệt</p>
+                
+                <div class="input-group">
+                    <i class="fas fa-heart input-icon"></i>
+                    <input 
+                        type="text" 
+                        id="nameInput" 
+                        placeholder="Nhập tên vào..."
+                        autocomplete="off"
+                    >
+                </div>
+
+                <!-- PHẦN MỚI: Câu trêu ghẹo nhí nhảnh -->
+                <div class="teaser-section">
+                    <div class="teaser-icon">
+                        <i class="fas fa-smile-wink"></i>
+                    </div>
+                    <div class="teaser-text" id="teaserText">
+                        <!-- Câu trêu ghẹo sẽ hiện ở đây -->
+                    </div>
+                    <div class="teaser-dots">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <p class="teaser-hint">
+                        <i class="fas fa-arrow-right"></i>
+                        Bấm nút bên dưới để nhận lời chúc
+                        <i class="fas fa-arrow-left"></i>
+                    </p>
+                </div>
+                <!-- KẾT THÚC PHẦN MỚI -->
+                
+                <button class="btn-create" id="createBtn">
+                    <span>Gửi lời chúc</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+
+                <div class="decoration">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- TRANG 2: Thư chúc mừng (giữ nguyên) -->
+        <div class="page page-2" id="page2">
+            <div class="letter-container">
+                <!-- Phong thư -->
+                <div class="envelope-wrapper">
+                    <div class="envelope" id="envelope">
+                        <div class="envelope-front">
+                            <i class="fas fa-envelope"></i>
+                            <span>Mở thư</span>
+                        </div>
+                        <div class="envelope-back"></div>
+                    </div>
+                </div>
+
+                <!-- Nội dung thư -->
+                <div class="letter-card glass-effect" id="letterCard">
+                    <div class="letter-header">
+                        <h2>💌 Chúc mừng 8/3 💌</h2>
+                    </div>
+                    
+                    <div class="letter-body">
+                        <p class="greeting" id="greeting">Gửi <span class="name-display" id="nameDisplay"></span> thân yêu,</p>
+                        <div class="wish-box" id="wishBox">
+                            <!-- Lời chúc random sẽ hiện ở đây -->
+                        </div>
+                        <p class="signature">Yêu thương,</p>
+                        <p class="signature-name">Trai A1</p>
+                    </div>
+
+                    <div class="letter-footer">
+                        <i class="fas fa-heart"></i>
+                        <i class="fas fa-heart"></i>
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+
+                <!-- Video -->
+                <div class="video-wrapper" id="videoWrapper">
+                    <video id="greetingVideo" loop playsinline>
+                        <source src="video.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Nút quay lại -->
+                <button class="btn-back" id="backBtn">
+                    <i class="fas fa-arrow-left"></i>
+                    Gửi cho người khác
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
